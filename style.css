@@ -1,0 +1,77 @@
+*{
+    margin:0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(66, 66, 66);
+    
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: center;
+}
+
+main{
+    margin-top: 4%;
+    margin-bottom: 4%;
+    background-color: rgb(2, 59, 61);
+    width: 30vw;
+    border-radius: 10px;
+    border: solid rgba(32, 32, 32, 0.521) 2px;
+    box-sizing: border-box;
+}
+#display{
+    background-color: rgba(240, 255, 255, 0.863);
+    padding: 2%;
+    width: 96%;
+    height: 45px;
+    border-radius: 10px 10px 0 0;
+    font-size: 3vw;
+    text-align: center;
+    box-sizing: content-box;
+    font-family: monospace;
+    font-weight: 530;
+}
+section{
+    width: 98%;
+    margin-left: 1%;
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+
+.teclado-digital{
+    text-align: center;
+    padding: 3px;
+    display: flex;
+    justify-content: space-between;
+}
+.teclado-digital button{
+    font-size: 44px;
+    padding: 3px;
+    width: 32%;
+    background-color: rgba(224, 248, 182, 0.808);
+    border: solid rgba(0, 0, 0, 0.808) 2px;
+    border-radius: 12px;
+}
+.teclado-digital button:hover{
+    background-color: rgba(243, 89, 33, 0.76);
+}
+#botao-igual{
+    width: 100%;
+}
+footer{
+    text-align:center;
+    font-size: 18px;
+    text-shadow: 1px 1px 1px rgba(0,0,0,0.6);
+    margin-bottom: 5px;
+}
+footer a{
+    text-decoration: none;
+    color: orangered;
+    padding-left: 3px;
+}
+footer a:hover{
+    color: orange;
+}

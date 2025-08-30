@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculadora</title>
+
+</head>
+<body>
+    <main>
+    <!--Campo branco de exibição do resultado-->
+        <div id="display"></div>
+    <!---->
+    <!--Botões numericos e operacionais-->
+        <section>
+            <div class="teclado-digital"> 
+                <button onclick="limparDisplay()">C</button><button onclick="inserirDisplay('/')" type="submit">/</button><button onclick="inserirDisplay('*')">X</button>
+            </div>
+            <div class="teclado-digital"> 
+                <button onclick="inserirDisplay('7')">7</button><button onclick="inserirDisplay('8')">8</button><button onclick="inserirDisplay('9')">9</button>
+            </div>
+            <div class="teclado-digital"> 
+                <button onclick="inserirDisplay('4')">4</button><button onclick="inserirDisplay('5')">5</button><button onclick="inserirDisplay('6')">6</button>
+            </div>
+            <div class="teclado-digital"> 
+                <button onclick="inserirDisplay('1')">1</button><button onclick="inserirDisplay(2)">2</button><button onclick="inserirDisplay('3')">3</button>
+            </div>
+            <div class="teclado-digital"> 
+                <button onclick="inserirDisplay('-')">-</button><button onclick="inserirDisplay('0')" type="submit">0</button><button onclick="inserirDisplay('+')">+</button>
+            </div>
+            <div class="teclado-digital">
+                <button id="botao-igual" onclick="calcular('=')">=</button>
+            </div>
+        </section>
+    <!---->
+    </main>
+
+    <footer>
+        <p>&copy;<a href="">Marcos Aviz</a></p>
+    </footer>
+    
+</body>
+<script src="script.js"></script>
+</html>
